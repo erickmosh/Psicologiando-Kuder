@@ -1,0 +1,110 @@
+/* Estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  padding: 0;
+  margin: 0;
+}
+
+/* Cabecera con Banner y Logo */
+header.cabecera {
+  position: relative;
+  width: 100%;
+  text-align: center;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.banner-img {
+  max-width: 100%; /* Ajusta el ancho máximo al contenedor */
+  height: auto; /* Mantiene la proporción del banner */
+  display: block;
+  margin: 0 auto; /* Centra el banner horizontalmente */
+}
+
+.logo {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+}
+
+.logo-img {
+  width: 100px; /* Ajusta el tamaño del logo según necesites */
+  height: auto;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(25, 76, 219, 0.1);
+}
+
+/* Formulario */
+form {
+  margin-top: 20px;
+}
+
+.preguntas {
+  margin-top: 20px;
+}
+
+.pregunta {
+  background: #4f7af06e;
+  border: 1px solid #ac121298;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 4px rgba(17, 48, 185, 0.05);
+}
+
+.pregunta p {
+  font-weight: bold;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.pregunta label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+#resultados {
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+canvas {
+  margin-top: 20px;
+}
